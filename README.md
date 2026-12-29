@@ -97,5 +97,5 @@ tests/test_feeder33.py          model checks
 
 ## License and citation
 
-Code: Apache-2.0 (`LICENSE`). Result tables and figures: CC BY 4.0. See
+Code: Apache-2.0 (`LICENSE`). Result tables: CC BY 4.0. Figures are not distributed here. See
 `CITATION.cff`.
