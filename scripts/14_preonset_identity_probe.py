@@ -26,7 +26,7 @@ Three outcomes:
 
 Usage (PowerShell, one line):
 
-  python scripts\14_preonset_identity_probe.py --dataset C:\research\mgxrl\Dataset
+  python scripts\14_preonset_identity_probe.py --dataset C:/research/mgxrl/Dataset
 
 Reads nothing from the package; only pandas + numpy, so was run against
 the release without touching plant code.

@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper and this software release."
-title: "mgxrl: Source-level trust weighting for resilient consensus secondary control of microgrids (code, reference model, trained policies and results)"
-version: 1.1.0
-date-released: 2026-11-16
+title: "mgxrl: Resilient consensus secondary control of microgrids (code, models and results)"
+version: 2.0.0
+date-released: 2026-12-27   # set to the release date
 doi: "10.5281/zenodo.24134204"
 license: Apache-2.0
 repository-code: "https://github.com/Leo-6xz/mgxrl"
-keywords: [microgrid, distributed secondary control, resilient consensus, false data injection, trust weighting, W-MSR, cyber-physical security]
+keywords: [microgrid, distributed secondary control, resilient consensus, false data injection, power sharing, clock drift, W-MSR, cyber-physical security]
 authors:
   - family-names: Ogar
     given-names: Emmanuel Ede

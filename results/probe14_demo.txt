@@ -1,0 +1,12 @@
+Additive  P_DG1  3.557e-07      34.34   9.653e+07             149.3         0.0002852  IDENTICAL
+Additive  f_DG1  4.444e-07  0.0005956        1340            0.0241          0.007416  IDENTICAL
+     DoS  P_DG1      1.336      1.222      0.9149             149.3                 0 CONFOUNDED
+     DoS  f_DG1   2.12e-05  1.939e-05      0.9145            0.0241                 0 CONFOUNDED
+    Ramp  P_DG1  2.473e-08       1.54   6.226e+07             149.3         0.0005705  IDENTICAL
+    Ramp  f_DG1  1.877e-11  2.562e-05   1.365e+06            0.0241            0.0579  IDENTICAL
+Sinusoid  P_DG1  2.473e-08      0.961   3.886e+07             149.3         0.0005705  IDENTICAL
+Sinusoid  f_DG1  3.961e-13  1.524e-05   3.847e+07            0.0241            0.0579  IDENTICAL
+SlowRamp  P_DG1  2.892e-06     0.9353   3.234e+05             149.3                 0  IDENTICAL
+SlowRamp  f_DG1  2.875e-09  1.484e-05        5161            0.0241         0.0002852  IDENTICAL
+ Stealth  P_DG1  1.302e-07     0.4291   3.296e+06             149.3          0.001141  IDENTICAL
+ Stealth  f_DG1   2.06e-12  6.797e-06     3.3e+06            0.0241           0.01369  IDENTICAL
